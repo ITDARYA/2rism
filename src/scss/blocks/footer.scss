@@ -1,0 +1,161 @@
+.footer {
+    padding-top: 120px;
+    padding-bottom: 120px;
+    background-color: #f9f9f9;
+    @media (max-width: 600px) {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+    &__inner {
+        display: flex;
+        justify-content: space-between;
+        gap: 64px;
+        @media (max-width: 1139px) {
+            flex-wrap: wrap;
+        }
+
+        .footer__left {
+            max-width: 354px;
+
+            .footer__logo {
+                display: block;
+                margin-bottom: 16px;
+                width: 87px;
+                height: 35px;
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+            }
+
+            .footer__text {
+                margin-bottom: 32px;
+                max-width: 354px;
+                font-weight: 300;
+                font-size: 13px;
+                color: #5b5b5b;
+            }
+
+            .socials {
+                display: flex;
+                align-items: center;
+                gap: 32px;
+
+                &__item {
+                    width: 32px;
+                    height: 32px;
+
+                    &-link {
+                        display: block;
+                        width: 100%;
+                        height: 100%;
+                    }
+                }
+            }
+        }
+
+        .footer__nav-wrapper {
+            max-width: 505px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 64px;
+            @media (max-width: 480px) {
+                gap: 24px;
+            }
+            .nav {
+                &__title {
+                    margin-bottom: 20px;
+                    font-weight: 500;
+                    font-size: 18px;
+                    color: #161414;
+                }
+
+                &__list {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 12px;
+
+                    .nav__item {
+                        min-width: max-content;
+
+                        &-link {
+                            font-weight: 400;
+                            font-size: 13px;
+                            color: #5b5b5b;
+                            transition: color 0.3s ease-in-out;
+
+                            &:hover {
+                                color: #7b61ff;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .footer__right {
+            max-width: 388px;
+
+            .footer__form-title {
+                margin-bottom: 20px;
+                font-weight: 500;
+                font-size: 18px;
+                color: #161414;
+            }
+
+            .form {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 16px;
+
+                .form__input-wrapper {
+                    position: relative;
+
+                    &:focus-within {
+                        .form__input-label {
+                            top: 12px;
+                        }
+                    }
+
+                    .form__input {
+                        border-radius: 12px;
+                        padding: 16px 16px 16px 56px;
+                        width: 300px;
+                        height: 72px;
+                        background-color: #fff;
+                        background-image: url("../img/letter.svg");
+                        background-size: 24px 24px;
+                        background-position: left 16px center;
+                        background-repeat: no-repeat;
+                        font-weight: 500;
+                        font-size: 16px;
+                        color: #161414;
+                    }
+
+                    .form__input-label {
+                        position: absolute;
+                        top: 26px;
+                        left: 56px;
+                        font-weight: 300;
+                        font-size: 14px;
+                        line-height: 114%;
+                        color: #5b5b5b;
+                        pointer-events: none;
+                        transition: top 0.3s ease-in;
+
+                        &.active {
+                            top: 12px;
+                        }
+                    }
+                }
+
+                .form__btn {
+                    width: 72px;
+                    height: 72px;
+                }
+            }
+        }
+    }
+}

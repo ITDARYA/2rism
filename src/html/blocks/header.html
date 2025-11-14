@@ -1,0 +1,90 @@
+<header class="header">
+    <div class="container">
+        <div class="header__inner">
+            <div class="header__top">
+                <a href="#" class="header__logo">
+                    <img src="img/logo.svg" alt="логотип 2rism" />
+                </a>
+                <nav class="header__nav nav">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="#" class="nav__item-link active">Home</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__item-link">Hotels</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__item-link">Restaurants</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__item-link">Tours</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__item-link">Destinations</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__item-link">Activities</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__item-link">Contact</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="header__user user">
+                    <div class="user__content">
+                        <span class="user__text">Holla,</span>
+                        <div class="user__name">Ales Nesetril</div>
+                    </div>
+                    <div class="user__avatar">
+                        <img src="img/user.jpg" alt="фото пользователя" />
+                    </div>
+                </div>
+                <button class="header__burger burger">
+                    <span class="burger__line"></span>
+                </button>
+            </div>
+            <div class="header__center">
+                <h1 class="header__title">Discover the most engaging places</h1>
+                <button class="header__btn">Discover on 3D Globe</button>
+            </div>
+            <!-- form -->
+            <form class="header__form form" action="">
+                <div class="form__item form__item_location">
+                    <label class="form__label" for="location">Location</label>
+                    <input autocomplete="off" class="form__input" type="text" id="location" />
+                </div>
+                <div class="form__item form__item_activity">
+                    <label class="form__label" for="activity">Activity</label>
+                    <select class="form__select" name="activity" id="activity">
+                        <option value="all">All Activities</option>
+                        <option value="Culture">Culture</option>
+                        <option value="Sport">Sport</option>
+                        <option value="Extreme">Extreme</option>
+                    </select>
+                </div>
+                <div class="form__item form__item_date">
+                    <label class="form__label" for="date">When</label>
+                    <input class="form__input" type="text" id="date" placeholder="Choose a Date" />
+                </div>
+                <div class="form__item form__item_guests">
+                    <label class="form__label" for="guests">Guests</label>
+                    <select class="form__select" name="guests" id="guests">
+                        <option value="all">1 guest</option>
+                        <option value="2">2 guests</option>
+                        <option value="3">3 guests</option>
+                        <option value="4">4 guests or more</option>
+                    </select>
+                </div>
+                <button class="btn_search form__btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M18.031 16.617L22.314 20.899L20.899 22.314L16.617 18.031C15.0237 19.3082 13.042 20.0029 11 20C6.032 20 2 15.968 2 11C2 6.032 6.032 2 11 2C15.968 2 20 6.032 20 11C20.0029 13.042 19.3082 15.0237 18.031 16.617ZM16.025 15.875C17.2941 14.5699 18.0029 12.8204 18 11C18 7.132 14.867 4 11 4C7.132 4 4 7.132 4 11C4 14.867 7.132 18 11 18C12.8204 18.0029 14.5699 17.2941 15.875 16.025L16.025 15.875Z"
+                            fill="white" />
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </div>
+</header>
+
+@@include('mobile-menu.html')

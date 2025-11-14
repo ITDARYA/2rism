@@ -1,0 +1,44 @@
+.mobile-menu {
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    right: 0;
+    width: 320px;
+    height: 100%;
+    padding: 40px;
+    transform: translate(100%, 0px);
+    background-color: #141d22;
+    transition: all 0.3s ease-in-out;
+    overflow: auto;
+
+    &.active {
+        transform: translate(0px, 0px);
+    }
+
+    &__inner {
+        .nav {
+            &__list {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 30px;
+
+                .nav__item {
+                    min-width: max-content;
+
+                    &-link {
+                        font-weight: 600;
+                        font-size: 28px;
+                        text-transform: capitalize;
+                        color: rgba(255, 255, 255, 0.7);
+                        transition: color 0.3s ease-in-out;
+
+                        &:hover {
+                            color: #7b16ff;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
